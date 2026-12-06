@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elora-jewellery</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">ELORA</div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#collections">Collections</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-icons">
+
+                <a href="#" class="wishlist-icon">
+                    ♡ <span id="wishlist-count">0</span>
+                </a>
+
+                <a href="#" class="cart-icon">
+                    🛍 <span id="cart-count">0</span>
+                </a>
+
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="subtitle">TIMELESS ELEGANCE</p>
+
+                <h1>Jewellery That Tells Your Story</h1>
+
+                <p class="description"> Discover beautiful jewellery crafted to make
+                    every moment special.</p>
+
+                <a href="#collections" class="hero-btn">Explore Collections</a>
+            </div>
+        </section>
+
+        
+        <section class="products" id="collections">
+
+            <div class="section-heading">
+                <p>THE ELORA EDIT</p>
+                <h2>Trending Now</h2>
+                <span>Gold classics and diamonds made to shine.</span>
+            </div>
+
+            <div class="product-controls">
+
+                <input type="text" id="search-input" placeholder="Search jewellery...">
+
+                <div id="category-buttons"></div>
+
+                <select id="sort-products">
+                    <option value="">Sort By</option>
+                    <option value="low-high">Price: Low to High</option>
+                    <option value="high-low">Price: High to Low</option>
+                </select>
+
+            </div>
+
+            <div class="product-container" id="product-container">
+                <p>Loading...</p>
+            </div>
+        </section>
+
+
+        <section class="cart-section">
+
+            <h2>Shopping Cart</h2>
+
+            <div id="cart-items">
+
+            </div>
+
+            <h3>Total: ₹<span id="cart-total">0</span></h3>
+
+        </section>
+
+
+        <section class="about" id="about">
+
+            <div class="about-image">
+                <img src="https://images.pexels.com/photos/29502924/pexels-photo-29502924/free-photo-of-elegant-gold-jewelry-set-with-necklace-and-earrings.jpeg?auto=compress&dpr=1&h=750&w=1260"
+                    alt="Elegant gold jewellery collection">
+            </div>
+
+            <div class="about-content">
+                <span>OUR STORY</span>
+
+                <h2>Jewellery That Celebrates You</h2>
+
+                <p>
+                    At ELORA, we believe every piece of jewellery tells
+                    a story. Our collections combine modern designs with
+                    timeless elegance to make every moment special.
+                </p>
+
+                <a href="#collections" class="about-btn">Discover More</a>
+            </div>
+
+        </section>
+
+
+
+       
+
+        <section class="contact" id="contact">
+
+            <div class="contact-heading">
+                <span>GET IN TOUCH</span>
+                <h2>We'd Love to Hear From You</h2>
+                <p>Have a question? Send us a message.</p>
+            </div>
+
+            <div class="contact-container">
+
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+
+                    <p>✉ Email: hello@elora.com</p>
+                    <p>☎ Phone: +91 98765 43210</p>
+                    <p>⌖ Location: Surat, Gujarat</p>
+                </div>
+
+                <form class="contact-form" id="contact-form">
+
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                        <small class="error"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Your Email" required>
+                        <small class="error"></small>
+                    </div>
+
+                    <div class="form-group">
+                        <input type="tel" id="phone" placeholder="Your Phone" required>
+                        <small class="error"></small>
+                    </div>
+
+                    <button type="submit">Send Message</button>
+
+                    <p id="success-message"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+
+    </main>
+
+
+   
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-brand">
+                <h2>ELORA</h2>
+                <p>Jewellery That Tells Your Story.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#collections">Collections</a>
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Follow Us</h3>
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">Pinterest</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 ELORA. All Rights Reserved.</p>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

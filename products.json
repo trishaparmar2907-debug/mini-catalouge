@@ -1,0 +1,114 @@
+[
+    {
+        "id": 1,
+        "name": "Golden Bracelet",
+        "category": "Bracelets",
+        "price": 1500,
+        "image": "images/bracelet1.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Diamond Bracelet",
+        "category": "Bracelets",
+        "price": 2200,
+        "image": "images/bracelet2.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Bracelet",
+        "category": "Bracelets",
+        "price": 1800,
+        "image": "images/bracelet3.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Pearl Bracelet",
+        "category": "Bracelets",
+        "price": 2500,
+        "image": "images/bracelet4.jpg"
+    },
+    {
+        "id": 5,
+        "name": "Golden Chain",
+        "category": "Chains",
+        "price": 2500,
+        "image": "images/chain1.jpg"
+    },
+    {
+        "id": 6,
+        "name": "Diamond Chain",
+        "category": "Chains",
+        "price": 3500,
+        "image": "images/chain2.jpg"
+    },
+    {
+        "id": 7,
+        "name": "Chain",
+        "category": "Chains",
+        "price": 2000,
+        "image": "images/chain3.jpg"
+    },
+    {
+        "id": 8,
+        "name": "Pearl Chain",
+        "category": "Chains",
+        "price": 3000,
+        "image": "images/chain4.jpg"
+    },
+    {
+        "id": 9,
+        "name": "Golden Earrings",
+        "category": "Earrings",
+        "price": 1200,
+        "image": "images/ear1.jpg"
+    },
+    {
+        "id": 10,
+        "name": "Diamond Earrings",
+        "category": "Earrings",
+        "price": 2200,
+        "image": "images/ear2.jpg"
+    },
+    {
+        "id": 11,
+        "name": "Pearl Earrings",
+        "category": "Earrings",
+        "price": 1800,
+        "image": "images/ear3.jpg"
+    },
+    {
+        "id": 12,
+        "name": "Earrings",
+        "category": "Earrings",
+        "price": 1500,
+        "image": "images/ear4.jpg"
+    },
+    {
+        "id": 13,
+        "name": "Diamond Ring",
+        "category": "Rings",
+        "price": 2800,
+        "image": "images/ring1.jpg"
+    },
+    {
+        "id": 14,
+        "name": "Golden Ring",
+        "category": "Rings",
+        "price": 1800,
+        "image": "images/ring2.jpg"
+    },
+    {
+        "id": 15,
+        "name": "Ring",
+        "category": "Rings",
+        "price": 1200,
+        "image": "images/ring3.jpg"
+    },
+    {
+        "id": 16,
+        "name": "Pearl Ring",
+        "category": "Rings",
+        "price": 2000,
+        "image": "images/ring4.jpg"
+    }
+]
